@@ -1,13 +1,13 @@
 [project]
 name = "assignment"
 version = "0.1.0"
-requires-python = ">=3.14"
+requires-python = ">=3.14" # Python version used/minimum python version required.
 dependencies = [
-    "requests>=2.34.2",
-    "scrapy>=2.20.0",
+    "requests>=2.34.2", # requests package.
+    "scrapy>=2.20.0", # scrapy package.
 ]
 
 [dependency-groups]
 dev = [
-    "ipython>=9.19.1",
+    "ipython>=9.19.1", # ipython as development dependency
 ]
