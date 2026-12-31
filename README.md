@@ -57,7 +57,6 @@ OlympicsScraping/
 ├── olympicscraper/
 │   ├── spiders/
 │   │   ├── __init__.py
-│   │   └── olympic.py
 │   ├── __init__.py
 │   ├── items.py
 │   ├── middlewares.py
@@ -73,13 +72,13 @@ OlympicsScraping/
 
 #### Main Components
 
-- `olympic.py`: Extracts data from the Wikipedia webpages.
-- `items.py`: Defines the structure of the scraped items.
-- `pipelines.py`: Cleans and transforms the extracted data.
-- `settings.py`: Contains the Scrapy project configuration.
-- `scrapy.cfg`: Contains the Scrapy project settings.
-- `pyproject.toml`: Defines project requirements and dependencies.
-- `uv.lock`: Records resolved dependency versions.
+- `spiders/__init__.py`: Extracts data from the Wikipedia webpages;
+- `items.py`: Defines the scraped items;
+- `pipelines.py`: Cleans and transforms the extracted data into usable format;
+- `settings.py`: Contains the Scrapy project configuration, e.g. USER_AGENT, obeying of robots.txt rules, etc.;
+- `scrapy.cfg`: Contains the Scrapy project settings;
+- `pyproject.toml`: Defines project requirements and dependencies;
+- `uv.lock`: Records resolved dependency versions, and ensures the reproducibility of the results;
 - `olympics.csv`: Contains the resulting dataset.
 
 ## Installation and Reproducibility
@@ -154,9 +153,6 @@ Example output:
 
 The scraper identifies itself through a custom User-Agent and
 collects publicly available information from Wikipedia.
-
-Only the webpages necessary to answer the research question
-are requested, minimizing unnecessary traffic.
 
 ### 13. Limitations
 
