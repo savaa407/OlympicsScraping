@@ -169,4 +169,5 @@ available on Wikipedia.
 
 ### 14. Individual Contributions
 Sava Hristov(student_nr: 2284081)- Web Scraper and Documentation;
+
 Raya Georgieva(student_nr: )- Data Analysis and Presentation;
