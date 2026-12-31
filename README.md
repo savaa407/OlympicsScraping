@@ -1,13 +1,3 @@
-clearly explain the /required environment, /dependencies, /installation, /execution commands, and /expected outputs.
-
-The documentation explains the /research question, /data source(s), operationalization choices
-(i.e., collection scope, extracted variables, and data cleaning), collection period, /relevant limitations,
-and /individual team member contributions.
-
-
-See "pyproject.toml" for required packages.
-
-
 # Olympics Web Scraper
 
 ## Project Description
@@ -38,7 +28,7 @@ regarding participation throughout the different editions of the Olympics, using
 ## Operationalization Choices
 
 ### 4. Collection Scope
-The scope of the collection has been limited to the Olympic competitions, organized the IOC(International Olympic Committe).
+The scope of the collection has been limited to the Olympic competitions, organized by the IOC(International Olympic Committee).
 
 ### 5. Extracted Variables
 | Variable | Data Type | Description |
@@ -54,10 +44,10 @@ The extracted data is processed using a Scrapy item pipeline.
 The following transformations are applied:
 
 - Conversion of numerical strings into integers;
-- Removal of "," thousands separators from numerical values;
-- Exclusion of cancelled and future Olympic editions;
+- Removal of "," thousands separator from numerical values;
+- Exclusion of cancelled Olympic editions and announced future venues;
 - Handling of exceptional numerical representations.
-(E.g. Regarding the participating teams in the 2018 Winter Olympics, it is recorded as `92+1` on Wikipedia.
+(I.e. Regarding the participating teams in the 2018 Winter Olympics, it is recorded as `92+1` on Wikipedia.
 The value is converted to `92`, since the participants of the `+1` team were already part of the other `92` delegations.
 
 ### 7. Project Structure
@@ -94,7 +84,6 @@ OlympicsScraping/
 
 ## Installation and Reproducibility
 
-
 ### 8. Environment and Dependencies
 
 #### Required Environment
@@ -111,9 +100,6 @@ OlympicsScraping/
 - `ipython`.
 
 The project dependencies and Python version requirements are also specified in `pyproject.toml`.
-
-/The `uv.lock` file ensures reproducibility by recording the exact
-/resolved dependency versions.
 
 ### 9. Installation
 
